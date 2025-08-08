@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Owsianka z owocami",
+    "image": "images/owsianka.jpg",
+    "ingredients": [
+      "Płatki owsiane - 50g",
+      "Mleko - 200ml",
+      "Banan - 1 szt",
+      "Jagody - garść",
+      "Miód - 1 łyżka"
+    ],
+    "instructions": "Ugotuj płatki owsiane na mleku. Dodaj pokrojonego banana, jagody i polej miodem."
+  },
+  {
+    "name": "Sałatka z kurczakiem",
+    "image": "images/salatka.jpg",
+    "ingredients": [
+      "Pierś z kurczaka - 150g",
+      "Sałata - 50g",
+      "Pomidor - 1 szt",
+      "Ogórek - 1 szt",
+      "Oliwa - 1 łyżka"
+    ],
+    "instructions": "Usmaż pierś z kurczaka i pokrój w kostkę. Wymieszaj z warzywami i oliwą."
+  },
+  {
+    "name": "Zupa krem z brokułów",
+    "image": "images/zupa-brokuly.jpg",
+    "ingredients": [
+      "Brokuły - 300g",
+      "Bulion warzywny - 500ml",
+      "Śmietanka - 50ml",
+      "Sól - do smaku",
+      "Pieprz - do smaku"
+    ],
+    "instructions": "Ugotuj brokuły w bulionie, zmiksuj blenderem, dodaj śmietankę i przyprawy."
+  },
+  {
+    "name": "Pudding chia z mango",
+    "image": "images/pudding-chia.jpg",
+    "ingredients": [
+      "Nasiona chia - 3 łyżki",
+      "Mleko kokosowe - 200ml",
+      "Mango - 1 szt",
+      "Miód - 1 łyżka"
+    ],
+    "instructions": "Wymieszaj nasiona chia z mlekiem kokosowym i odstaw na noc. Podawaj z musem z mango i miodem."
+  }
+]
